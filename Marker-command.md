@@ -26,6 +26,7 @@ Example: *`[pos=100,70,-52,color=0.25,1.0,0.0,icon=2]`*
 - color - An RGB colour value from 0.0 to 1.0.
 - icon - The index for the built in icon it should use.
 - item - The item that should be used for the icon instead of a built in one. Specified by its item id. Example: *`minecraft:dirt`*. Overrides the icon value
+- dimension - The dimension the marker should appear in. Example *`minecraft:overworld`*
 
 ### \<structure\>
 
